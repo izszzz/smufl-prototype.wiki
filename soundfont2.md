@@ -1,1 +1,0 @@
-[sf2synth.js](https://github.com/gree/sf2synth.js)
