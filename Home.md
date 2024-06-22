@@ -9,3 +9,6 @@ Welcome to the smufl-test wiki!
 
 ## soundfont2
 - [sf2synth.js](https://github.com/gree/sf2synth.js)
+
+## smf
+- [smfplayer.js](https://github.com/gree/smfplayer.js)
