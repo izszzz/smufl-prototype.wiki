@@ -9,6 +9,7 @@ Welcome to the smufl-test wiki!
 
 ## soundfont2
 - [sf2synth.js](https://github.com/gree/sf2synth.js)
+- [sf2日本語訳](https://github.com/zaief44444/sf2/blob/master/sfspec24_japanese/README.md)
 
 ## smf
 - [smfplayer.js](https://github.com/gree/smfplayer.js)
