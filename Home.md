@@ -11,6 +11,6 @@ Welcome to the smufl-test wiki!
 - [sf2synth.js](https://github.com/gree/sf2synth.js)
 - [sf2日本語訳](https://github.com/zaief44444/sf2/blob/master/sfspec24_japanese/README.md)
 - [SoundFont Technical Specification](https://freepats.zenvoid.org/sf2/sfspec24.pdf)
-
+- [Playing Soundfonts with the Web Audio API](https://loophole-letters.vercel.app/soundfonts) 
 ## smf
 - [smfplayer.js](https://github.com/gree/smfplayer.js)
