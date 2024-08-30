@@ -16,6 +16,7 @@ Welcome to the smufl-test wiki!
 
 ## smf
 - [smfplayer.js](https://github.com/gree/smfplayer.js)
+- [smfspec](https://github.com/yyagi8864/smfspec)
 
 ## Web Audio API
 - [Web Music ドキュメント](https://korilakkuma.github.io/Web-Music-Documentation/#section-scheduling)
