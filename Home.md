@@ -5,7 +5,7 @@ Welcome to the smufl-test wiki!
 
 ## devcontianer
 - [Available Dev Container Features](https://containers.dev/features)
-https://www.okash1n.works/how-to-use-git-inside-vscode-dev-container
+- https://www.okash1n.works/how-to-use-git-inside-vscode-dev-container
 
 ## smufl
 - [Standard Music Font Layout (SMuFL)](https://w3c.github.io/smufl/latest/#standard-music-font-layout-smufl)
