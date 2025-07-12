@@ -4,6 +4,7 @@ Welcome to the smufl-test wiki!
 # References
 
 ## devcontianer
+- [Available Dev Container Features](https://containers.dev/features)
 https://www.okash1n.works/how-to-use-git-inside-vscode-dev-container
 
 ## smufl
