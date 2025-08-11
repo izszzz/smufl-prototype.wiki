@@ -10,6 +10,7 @@ Welcome to the smufl-test wiki!
 ## smufl
 - [Standard Music Font Layout (SMuFL)](https://w3c.github.io/smufl/latest/#standard-music-font-layout-smufl)
 - [調号一覧](https://hp.vector.co.jp/authors/VA028660/mt/keysign.htm)
+- https://open-musictheory.github.io/
 - [楽譜描画のためのフォント仕様: SMuFL 準拠フォントの使用に関する覚書](https://qiita.com/takayoshi1968/items/1e538a8147db56b4b6a8)
 
 ## soundfont2
